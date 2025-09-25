@@ -128,3 +128,4 @@ como esses conceitos se aplicam em um caso real.
 
 👨‍💻 Desenvolvido para fins acadêmicos - Fatec Indaiatuba
 Wendell Brigido Chaves - ADS
+"# Chess_Threads-Processes" 
